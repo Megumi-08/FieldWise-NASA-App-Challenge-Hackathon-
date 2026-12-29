@@ -7,7 +7,7 @@
 
 **Live Application:** [https://fieldwise-agrosat.streamlit.app/](https://fieldwise-agrosat.streamlit.app/)  
 **Challenge:** NASA Space Apps Challenge — *#3 Field Shift: Adapting Farms with NASA Data*  
-**Team:** **MeteoriteEaters** (Harshit Bhatt, Abhishek Verma, Shubham Joshi)  
+**Team:** **MeteoriteEaters** (Abhishek Verma, Harshit Bhatt, Shubham Joshi)  
 
 ---
 
